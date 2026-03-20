@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "GeometryShape", "GeometryShape.csproj", "{106618BD-BB80-4E41-A573-D44B7946714D}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "GeometryShape.Tests", "..\GeometryShape.Tests\GeometryShape.Tests.csproj", "{C4B698DE-3947-486B-9C91-EB5B15484827}"
+	ProjectSection(ProjectDependencies) = postProject
+		{106618BD-BB80-4E41-A573-D44B7946714D} = {106618BD-BB80-4E41-A573-D44B7946714D}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{106618BD-BB80-4E41-A573-D44B7946714D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{106618BD-BB80-4E41-A573-D44B7946714D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{106618BD-BB80-4E41-A573-D44B7946714D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{106618BD-BB80-4E41-A573-D44B7946714D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C4B698DE-3947-486B-9C91-EB5B15484827}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C4B698DE-3947-486B-9C91-EB5B15484827}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C4B698DE-3947-486B-9C91-EB5B15484827}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C4B698DE-3947-486B-9C91-EB5B15484827}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F9DEAC80-EB33-4587-80B9-0E86857FE9FE}
+	EndGlobalSection
+EndGlobal
